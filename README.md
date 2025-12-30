@@ -1,0 +1,1 @@
+This ExamPortal project in which admin create questions and conduct quiz of different category and user takes quiz and practice it. This is backend which is developed with the help of java and spring boot, JPA and MYSQL DB.
